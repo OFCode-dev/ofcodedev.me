@@ -1,0 +1,8 @@
+# Agent notes stay local: GitHub Pages publishes every file in this repo
+MEMORY.md
+SOUL.md
+CLAUDE.md
+AGENTS.md
+.claude/
+.env
+.env.*
