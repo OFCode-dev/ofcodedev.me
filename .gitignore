@@ -6,3 +6,4 @@ AGENTS.md
 .claude/
 .env
 .env.*
+.DS_Store
