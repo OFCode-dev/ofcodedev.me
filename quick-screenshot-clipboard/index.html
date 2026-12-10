@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Click the icon to copy the visible area of the current tab as a PNG straight to your clipboard. No editor, no downloads, no account.">
+
+  <title>Quick Screenshot → Clipboard</title>
+  <link rel="canonical" href="https://ofcodedev.me/quick-screenshot-clipboard/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quick Screenshot → Clipboard">
+  <meta property="og:description" content="Click the icon to copy the visible area of the current tab as a PNG straight to your clipboard. No editor, no downloads, no account.">
+  <meta property="og:url" content="https://ofcodedev.me/quick-screenshot-clipboard/">
+  <meta property="og:image" content="https://ofcodedev.me/quick-screenshot-clipboard/assets/hero.png">
+  <meta property="og:image:alt" content="Quick Screenshot → Clipboard">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quick Screenshot → Clipboard">
+  <meta name="twitter:description" content="Click the icon to copy the visible area of the current tab as a PNG straight to your clipboard. No editor, no downloads, no account.">
+  <meta name="twitter:image" content="https://ofcodedev.me/quick-screenshot-clipboard/assets/hero.png">
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #17151c;
+      --muted: #5f5a67;
+      --border: #e5e1e8;
+      --accent: #0060df;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111117;
+        --text: #f6f5f8;
+        --muted: #b7b1bd;
+        --border: #302b35;
+        --accent: #5aa2ff;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(820px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+
+    h2 {
+      margin: 38px 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    p, li, td, th { font-size: 16px; }
+    ul, ol { padding-left: 24px; }
+    .lead { font-size: 18px; color: var(--muted); margin: 0 0 28px; }
+    strong { font-weight: 750; }
+    a { color: var(--accent); }
+
+    .hero {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 8px 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .cta {
+      display: inline-block;
+      margin: 18px 0 4px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .stores { margin: 0 0 8px; color: var(--muted); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+    }
+
+    th, td {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    code {
+      background: color-mix(in srgb, var(--border) 45%, transparent);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Quick Screenshot → Clipboard</h1>
+    <p class="lead"><strong>One-click screenshot to clipboard.</strong> Click the icon and the visible area of the current tab is captured as a PNG and copied straight to your clipboard — ready to paste anywhere. No editor, no file downloads, no account.</p>
+
+    <img class="hero" src="assets/hero.png" alt="Quick Screenshot → Clipboard — one click copies the visible tab as a PNG">
+
+    <p><a class="cta" href="https://chromewebstore.google.com/detail/quick-screenshot-%E2%86%92-clipbo/pimodklbppjmjnpmhaipihkfnbnldebh">Get it on the Chrome Web Store →</a></p>
+    <p class="stores">Also on <a href="https://microsoftedge.microsoft.com/addons/detail/quick-screenshot-%E2%86%92-clipbo/ooiimcgholikdnlehogekbbfbmekinfb">Microsoft Edge Add-ons</a> and <a href="https://addons.mozilla.org/en-US/firefox/addon/quick-screenshot-clipboard/">Firefox Add-ons</a> (desktop &amp; Android).</p>
+
+    <h2>Why this exists</h2>
+    <p>Taking a screenshot, finding the file and dragging it into a chat is a constant micro-task. This extension collapses it to <strong>click → paste</strong>:</p>
+    <ol>
+      <li>Click the extension icon</li>
+      <li>The visible part of the active tab is captured as a PNG</li>
+      <li>Paste with <strong>Ctrl+V</strong> / <strong>Cmd+V</strong> into Slack, ChatGPT, Docs, Notion, email, tickets — anywhere that accepts images</li>
+    </ol>
+    <p>Perfect for bug reports, sharing snippets of pages, feeding screenshots to AI chats, and quick documentation. Pin it to your toolbar for true one-click access.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>📸 <strong>One click</strong> — no region selection, no editor, no extra steps</li>
+      <li>📋 <strong>Straight to clipboard</strong> — never touches your disk, no downloads folder clutter</li>
+      <li>⚡ <strong>Tiny</strong> — a few KB, Manifest V3, no dependencies</li>
+      <li>🔒 <strong>Private by design</strong> — no accounts, no tracking, no analytics, no data collection; everything runs locally</li>
+      <li>🆓 <strong>Free &amp; open source</strong> — MIT licensed</li>
+    </ul>
+
+    <h2>Permissions (all of them)</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td><code>activeTab</code></td><td>Capture the visible area of the tab you're on, only when you click the icon</td></tr>
+      <tr><td><code>clipboardWrite</code></td><td>Put the PNG on your clipboard</td></tr>
+    </table>
+    <p>That's the full list — no host permissions, no background access to your browsing.</p>
+
+    <h2>Install from source (developer mode)</h2>
+    <ol>
+      <li>Clone the <a href="https://github.com/OFCode-dev/quick-screenshot-clipboard">repository</a></li>
+      <li>Open <code>chrome://extensions</code> and enable <strong>Developer mode</strong></li>
+      <li>Click <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code></li>
+    </ol>
+
+    <h2>FAQ</h2>
+    <p><strong>Why doesn't it work on some pages?</strong><br>
+    Chrome blocks screenshots on internal pages (<code>chrome://</code>, <code>chrome-extension://</code>, the Web Store) for security. Regular <code>https://</code> pages all work.</p>
+    <p><strong>Does it capture the full page?</strong><br>
+    It captures the <strong>visible area</strong> of the tab — what you see is what you get. For whole pages, use its sister <a href="../stitch-screenshot-clipboard/">Stitch Screenshot → Clipboard</a>.</p>
+    <p><strong>Where are my screenshots stored?</strong><br>
+    Nowhere. The PNG goes to your clipboard and exists only there.</p>
+
+    <h2>The family</h2>
+    <p>The eldest of three siblings, all built on the same promise — one click, straight to the clipboard. <a href="../stitch-screenshot-clipboard/">Stitch</a> captures the <strong>full page</strong>, and the youngest, <a href="../frame-screenshot-clipboard/">Frame</a>, captures the <strong>current video frame</strong>.</p>
+
+    <h2>Support</h2>
+    <ul>
+      <li>🐛 <a href="https://github.com/OFCode-dev/quick-screenshot-clipboard/issues">Report a bug or request a feature</a></li>
+      <li>📖 <a href="support.html">Support page</a></li>
+      <li>📧 <a href="mailto:contact@ofcodedev.me">contact@ofcodedev.me</a></li>
+    </ul>
+
+    <h2>Privacy &amp; license</h2>
+    <p>No data collection — see the <a href="privacy.html">Privacy Policy</a>. Code is MIT licensed.</p>
+  </main>
+</body>
+</html>
